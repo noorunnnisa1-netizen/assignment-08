@@ -1,0 +1,37 @@
+body{
+    background-image: url(./sparkle.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px;
+}
+#cake{
+    width: 400px;
+    border-radius: 4px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+.wish{
+    background-color:rgba(234, 149, 177, 0.331);
+    text-align: center;
+    border-radius: 3%;
+    padding: 80px;
+    border-left: 15px;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    color: purple;
+    font-size: 45px;
+}
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+h3{
+    margin-top: 2px;
+}
+img:hover{
+    filter: none;
+}
